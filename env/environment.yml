@@ -1,0 +1,8 @@
+name: qc-pipeline
+channels:
+  - conda-forge
+dependencies:
+  - nextflow
+  - fastqc
+  - multiqc
+  - python=3.10
